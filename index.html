@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football LiveScore Tracker MVP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-futbol"></i> Football LiveScore MVP</h1>
+            <div class="controls">
+                <button id="theme-toggle" class="btn"><i class="fas fa-moon"></i> Theme</button>
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search teams...">
+                    <button id="search-btn" class="btn"><i class="fas fa-search"></i></button>
+                </div>
+                <button id="fetch-live" class="btn btn-accent"><i class="fas fa-sync-alt"></i> Fetch Live Data</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Section 1: Leagues -->
+        <section id="leagues-section">
+            <h2>Top Leagues</h2>
+            <div id="leagues-container" class="cards-container"></div>
+        </section>
+
+        <!-- Section 2: Live Matches -->
+        <section id="matches-section">
+            <h2>Live Matches <span id="last-updated"></span></h2>
+            <div id="status-message"></div>
+            <div id="matches-container" class="cards-container"></div>
+        </section>
+
+        <!-- Section 3: Standings -->
+        <section id="standings-section">
+            <h2>League Standings</h2>
+            <div class="controls">
+                <select id="standings-league-select">
+                    <option value="39">Premier League</option>
+                    <option value="140">La Liga</option>
+                    <option value="78">Bundesliga</option>
+                    <option value="135">Serie A</option>
+                    <option value="61">Ligue 1</option>
+                </select>
+                <select id="standings-season-select">
+                    <option value="2023">2023/24</option>
+                    <option value="2024">2024/25</option>
+                </select>
+                <button id="load-standings" class="btn">Load Table</button>
+            </div>
+            <div id="standings-container"></div>
+        </section>
+
+        <!-- Section 4: Match Details (Hidden by default) -->
+        <section id="match-details-section" class="hidden">
+            <button id="back-btn" class="btn"><i class="fas fa-arrow-left"></i> Back</button>
+            <div id="match-details-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Football LiveScore Tracker  &copy; 2025 </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,882 @@
+{
+  "leagues": [
+    {
+      "id": 39,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "🏴",
+      "code": "PL"
+    },
+    {
+      "id": 140,
+      "name": "La Liga",
+      "country": "Spain",
+      "logo": "🇪🇸",
+      "code": "LL"
+    },
+    {
+      "id": 78,
+      "name": "Bundesliga",
+      "country": "Germany",
+      "logo": "🇩🇪",
+      "code": "BL"
+    },
+    {
+      "id": 135,
+      "name": "Serie A",
+      "country": "Italy",
+      "logo": "🇮🇹",
+      "code": "SA"
+    },
+    {
+      "id": 61,
+      "name": "Ligue 1",
+      "country": "France",
+      "logo": "🇫🇷",
+      "code": "FL"
+    },
+    {
+      "id": 2,
+      "name": "Champions League",
+      "country": "Europe",
+      "logo": "⭐",
+      "code": "CL"
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "leagueId": 39,
+      "leagueName": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Chelsea",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "minute": 90,
+      "date": "2024-09-25",
+      "time": "15:00",
+      "venue": "Emirates Stadium",
+      "events": [
+        {
+          "minute": 23,
+          "type": "goal",
+          "team": "home",
+          "player": "Bukayo Saka",
+          "description": "Beautiful left-footed finish"
+        },
+        {
+          "minute": 45,
+          "type": "goal",
+          "team": "away",
+          "player": "Raheem Sterling",
+          "description": "Close range tap-in"
+        },
+        {
+          "minute": 67,
+          "type": "goal",
+          "team": "home",
+          "player": "Martin Odegaard",
+          "description": "Long range strike"
+        },
+        {
+          "minute": 78,
+          "type": "yellow-card",
+          "team": "away",
+          "player": "Enzo Fernandez",
+          "description": "Late challenge"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 15,
+          "away": 8
+        },
+        "shotsOnTarget": {
+          "home": 6,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 12,
+          "away": 14
+        },
+        "offsides": {
+          "home": 2,
+          "away": 1
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "lineups": {
+        "home": [
+          "Ramsdale",
+          "White",
+          "Saliba",
+          "Gabriel",
+          "Zinchenko",
+          "Partey",
+          "Odegaard",
+          "Xhaka",
+          "Saka",
+          "Jesus",
+          "Martinelli"
+        ],
+        "away": [
+          "Sanchez",
+          "James",
+          "Silva",
+          "Colwill",
+          "Chilwell",
+          "Gallagher",
+          "Caicedo",
+          "Fernandez",
+          "Sterling",
+          "Palmer",
+          "Mudryk"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "leagueId": 39,
+      "leagueName": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Liverpool",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "LIVE",
+      "minute": 65,
+      "date": "2024-09-25",
+      "time": "17:30",
+      "venue": "Old Trafford",
+      "events": [
+        {
+          "minute": 34,
+          "type": "yellow-card",
+          "team": "home",
+          "player": "Scott McTominay",
+          "description": "Professional foul"
+        },
+        {
+          "minute": 58,
+          "type": "yellow-card",
+          "team": "away",
+          "player": "Curtis Jones",
+          "description": "Dangerous tackle"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "shots": {
+          "home": 4,
+          "away": 12
+        },
+        "shotsOnTarget": {
+          "home": 1,
+          "away": 5
+        },
+        "corners": {
+          "home": 2,
+          "away": 6
+        },
+        "fouls": {
+          "home": 15,
+          "away": 8
+        },
+        "offsides": {
+          "home": 3,
+          "away": 1
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "lineups": {
+        "home": [
+          "Onana",
+          "Dalot",
+          "Varane",
+          "Martinez",
+          "Shaw",
+          "Casemiro",
+          "Eriksen",
+          "Fernandes",
+          "Antony",
+          "Rashford",
+          "Hojlund"
+        ],
+        "away": [
+          "Alisson",
+          "Alexander-Arnold",
+          "Konate",
+          "Van Dijk",
+          "Robertson",
+          "Szoboszlai",
+          "Mac Allister",
+          "Jones",
+          "Salah",
+          "Nunez",
+          "Diaz"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "leagueId": 140,
+      "leagueName": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Madrid",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "minute": null,
+      "date": "2024-09-28",
+      "time": "20:00",
+      "venue": "Camp Nou",
+      "events": [],
+      "stats": null,
+      "lineups": null
+    },
+    {
+      "id": 4,
+      "leagueId": 78,
+      "leagueName": "Bundesliga",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "Borussia Dortmund",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
+      "minute": 90,
+      "date": "2024-09-24",
+      "time": "17:30",
+      "venue": "Allianz Arena",
+      "events": [
+        {
+          "minute": 10,
+          "type": "goal",
+          "team": "home",
+          "player": "Harry Kane",
+          "description": "Penalty kick"
+        },
+        {
+          "minute": 25,
+          "type": "goal",
+          "team": "away",
+          "player": "Marco Reus",
+          "description": "Free kick"
+        },
+        {
+          "minute": 45,
+          "type": "goal",
+          "team": "home",
+          "player": "Leroy Sane",
+          "description": "Counter attack"
+        },
+        {
+          "minute": 67,
+          "type": "goal",
+          "team": "away",
+          "player": "Donyell Malen",
+          "description": "Header"
+        },
+        {
+          "minute": 83,
+          "type": "goal",
+          "team": "home",
+          "player": "Jamal Musiala",
+          "description": "Individual brilliance"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "shots": {
+          "home": 18,
+          "away": 9
+        },
+        "shotsOnTarget": {
+          "home": 8,
+          "away": 4
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "fouls": {
+          "home": 10,
+          "away": 16
+        },
+        "offsides": {
+          "home": 1,
+          "away": 4
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "lineups": {
+        "home": [
+          "Neuer",
+          "Mazraoui",
+          "Upamecano",
+          "Kim",
+          "Davies",
+          "Kimmich",
+          "Goretzka",
+          "Sane",
+          "Musiala",
+          "Coman",
+          "Kane"
+        ],
+        "away": [
+          "Kobel",
+          "Wolf",
+          "Sule",
+          "Schlotterbeck",
+          "Bensebaini",
+          "Can",
+          "Sabitzer",
+          "Brandt",
+          "Reus",
+          "Malen",
+          "Fullkrug"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "leagueId": 135,
+      "leagueName": "Serie A",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Inter Milan",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "minute": 90,
+      "date": "2024-09-22",
+      "time": "18:00",
+      "venue": "San Siro",
+      "events": [
+        {
+          "minute": 5,
+          "type": "goal",
+          "team": "away",
+          "player": "Lautaro Martinez",
+          "description": "Quick break"
+        },
+        {
+          "minute": 38,
+          "type": "goal",
+          "team": "home",
+          "player": "Olivier Giroud",
+          "description": "Header from corner"
+        },
+        {
+          "minute": 79,
+          "type": "goal",
+          "team": "away",
+          "player": "Hakan Calhanoglu",
+          "description": "Penalty kick"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shotsOnTarget": {
+          "home": 4,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 6
+        },
+        "fouls": {
+          "home": 14,
+          "away": 11
+        },
+        "offsides": {
+          "home": 2,
+          "away": 3
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "lineups": {
+        "home": [
+          "Maignan",
+          "Calabria",
+          "Thiaw",
+          "Tomori",
+          "Hernandez",
+          "Loftus-Cheek",
+          "Krunic",
+          "Reijnders",
+          "Pulisic",
+          "Giroud",
+          "Leao"
+        ],
+        "away": [
+          "Sommer",
+          "Darmian",
+          "De Vrij",
+          "Acerbi",
+          "Dimarco",
+          "Barella",
+          "Calhanoglu",
+          "Mkhitaryan",
+          "Dumfries",
+          "Martinez",
+          "Thuram"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "leagueId": 61,
+      "leagueName": "Ligue 1",
+      "homeTeam": "PSG",
+      "awayTeam": "Marseille",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FT",
+      "minute": 90,
+      "date": "2024-09-23",
+      "time": "20:00",
+      "venue": "Parc des Princes",
+      "events": [
+        {
+          "minute": 12,
+          "type": "goal",
+          "team": "home",
+          "player": "Kylian Mbappe",
+          "description": "Solo run and finish"
+        },
+        {
+          "minute": 34,
+          "type": "goal",
+          "team": "home",
+          "player": "Kylian Mbappe",
+          "description": "Penalty kick"
+        },
+        {
+          "minute": 67,
+          "type": "goal",
+          "team": "home",
+          "player": "Ousmane Dembele",
+          "description": "Long range strike"
+        },
+        {
+          "minute": 89,
+          "type": "goal",
+          "team": "home",
+          "player": "Marco Asensio",
+          "description": "Tap-in"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "shots": {
+          "home": 22,
+          "away": 6
+        },
+        "shotsOnTarget": {
+          "home": 10,
+          "away": 2
+        },
+        "corners": {
+          "home": 9,
+          "away": 2
+        },
+        "fouls": {
+          "home": 8,
+          "away": 16
+        },
+        "offsides": {
+          "home": 1,
+          "away": 5
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "lineups": {
+        "home": [
+          "Donnarumma",
+          "Hakimi",
+          "Marquinhos",
+          "Skriniar",
+          "Mendes",
+          "Ugarte",
+          "Zaire-Emery",
+          "Vitinha",
+          "Dembele",
+          "Mbappe",
+          "Asensio"
+        ],
+        "away": [
+          "Lopez",
+          "Clauss",
+          "Gigot",
+          "Balerdi",
+          "Lodi",
+          "Rongier",
+          "Veretout",
+          "Harit",
+          "Sarr",
+          "Aubameyang",
+          "Ndiaye"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "leagueId": 2,
+      "leagueName": "Champions League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Real Madrid",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "NS",
+      "minute": null,
+      "date": "2024-10-01",
+      "time": "20:00",
+      "venue": "Etihad Stadium",
+      "events": [],
+      "stats": null,
+      "lineups": null
+    },
+    {
+      "id": 8,
+      "leagueId": 39,
+      "leagueName": "Premier League",
+      "homeTeam": "Tottenham",
+      "awayTeam": "Newcastle",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "minute": 90,
+      "date": "2024-09-24",
+      "time": "19:45",
+      "venue": "Tottenham Hotspur Stadium",
+      "events": [
+        {
+          "minute": 15,
+          "type": "goal",
+          "team": "home",
+          "player": "Son Heung-min",
+          "description": "Breakaway goal"
+        },
+        {
+          "minute": 32,
+          "type": "goal",
+          "team": "away",
+          "player": "Alexander Isak",
+          "description": "Header"
+        },
+        {
+          "minute": 67,
+          "type": "goal",
+          "team": "home",
+          "player": "James Maddison",
+          "description": "Free kick"
+        },
+        {
+          "minute": 84,
+          "type": "goal",
+          "team": "away",
+          "player": "Callum Wilson",
+          "description": "Penalty kick"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "shots": {
+          "home": 14,
+          "away": 10
+        },
+        "shotsOnTarget": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "fouls": {
+          "home": 11,
+          "away": 13
+        },
+        "offsides": {
+          "home": 2,
+          "away": 3
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 3
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "lineups": {
+        "home": [
+          "Vicario",
+          "Porro",
+          "Romero",
+          "Van de Ven",
+          "Udogie",
+          "Bissouma",
+          "Sarr",
+          "Maddison",
+          "Kulusevski",
+          "Son",
+          "Richarlison"
+        ],
+        "away": [
+          "Pope",
+          "Trippier",
+          "Schar",
+          "Botman",
+          "Burn",
+          "Longstaff",
+          "Guimaraes",
+          "Joelinton",
+          "Almiron",
+          "Isak",
+          "Gordon"
+        ]
+      }
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1,
+      "matchId": 1,
+      "userId": "user123",
+      "addedAt": "2024-09-25T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "matchId": 4,
+      "userId": "user123",
+      "addedAt": "2024-09-25T11:15:00Z"
+    }
+  ],
+  "standings": [
+    {
+      "id": 1,
+      "leagueId": 39,
+      "season": 2024,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Arsenal",
+          "points": 68,
+          "goalsDiff": 48,
+          "form": "WWWWD",
+          "all": {
+            "played": 28,
+            "win": 21,
+            "draw": 5,
+            "lose": 2,
+            "goals": {
+              "for": 67,
+              "against": 19
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "team": "Manchester City",
+          "points": 64,
+          "goalsDiff": 46,
+          "form": "WWWLW",
+          "all": {
+            "played": 28,
+            "win": 20,
+            "draw": 4,
+            "lose": 4,
+            "goals": {
+              "for": 70,
+              "against": 24
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "team": "Liverpool",
+          "points": 61,
+          "goalsDiff": 37,
+          "form": "WLWDW",
+          "all": {
+            "played": 28,
+            "win": 19,
+            "draw": 4,
+            "lose": 5,
+            "goals": {
+              "for": 65,
+              "against": 28
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "team": "Aston Villa",
+          "points": 59,
+          "goalsDiff": 25,
+          "form": "WDWWL",
+          "all": {
+            "played": 28,
+            "win": 18,
+            "draw": 5,
+            "lose": 5,
+            "goals": {
+              "for": 58,
+              "against": 33
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "team": "Tottenham",
+          "points": 53,
+          "goalsDiff": 15,
+          "form": "WLLDW",
+          "all": {
+            "played": 28,
+            "win": 16,
+            "draw": 5,
+            "lose": 7,
+            "goals": {
+              "for": 55,
+              "against": 40
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "leagueId": 140,
+      "season": 2024,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Real Madrid",
+          "points": 72,
+          "goalsDiff": 42,
+          "form": "WWWDW",
+          "all": {
+            "played": 28,
+            "win": 22,
+            "draw": 6,
+            "lose": 0,
+            "goals": {
+              "for": 64,
+              "against": 22
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "team": "Barcelona",
+          "points": 67,
+          "goalsDiff": 38,
+          "form": "WLWWW",
+          "all": {
+            "played": 28,
+            "win": 21,
+            "draw": 4,
+            "lose": 3,
+            "goals": {
+              "for": 62,
+              "against": 24
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "team": "Girona",
+          "points": 62,
+          "goalsDiff": 25,
+          "form": "LWDWW",
+          "all": {
+            "played": 28,
+            "win": 19,
+            "draw": 5,
+            "lose": 4,
+            "goals": {
+              "for": 58,
+              "against": 33
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "user123",
+      "name": "Football Fan",
+      "email": "fan@example.com",
+      "preferences": {
+        "favoriteTeams": ["Arsenal", "Barcelona"],
+        "favoriteLeagues": [39, 140],
+        "notifications": true
+      }
+    }
+  ]
+}
